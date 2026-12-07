@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">bonjour</string>
+    <string name="title_activity_main">bonjour</string>
+    <string name="package_name">com.dga.app</string>
+    <string name="custom_url_scheme">com.dga.app</string>
+</resources>
